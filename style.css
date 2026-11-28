@@ -1,0 +1,479 @@
+
+/* ===== Global Design ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background: #f7f7fc;
+    color: #25243a;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: #25243a;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+p {
+    font-size: 16px;
+    color: #68677d;
+}
+
+a {
+    transition: 0.3s ease;
+}
+
+/* ===== Home Container ===== */
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+    padding: 70px 0;
+}
+
+.container h1 {
+    font-size: 44px;
+    line-height: 1.2;
+}
+
+.container p {
+    font-size: 18px;
+    margin: 18px 0 28px;
+}
+
+/* ===== Navbar ===== */
+.nav,
+.navbar {
+    background: #ffffff;
+    padding: 17px 6%;
+    border-bottom: 1px solid #e9e7f2;
+    box-shadow: 0 3px 15px rgba(40, 30, 80, 0.05);
+}
+
+.nav {
+    text-align: right;
+}
+
+.nav a,
+.nav-container a {
+    color: #45415f;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: 600;
+}
+
+.nav a:hover,
+.nav-container a:hover {
+    color: #7357e8;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-container h2 {
+    color: #7357e8;
+    margin: 0;
+    font-size: 25px;
+}
+
+.nav-container a {
+    margin-left: 20px;
+    font-size: 15px;
+}
+
+/* ===== Buttons ===== */
+.button,
+.details-button,
+.resume-button {
+    display: inline-block;
+    padding: 11px 21px;
+    background: #7357e8;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    margin: 6px 4px;
+    border: none;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.button:hover,
+.details-button:hover,
+.resume-button:hover {
+    background: #5940c5;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(115, 87, 232, 0.2);
+}
+
+/* ===== General Sections ===== */
+.section {
+    background: #ffffff;
+    width: 75%;
+    max-width: 1000px;
+    margin: 28px auto;
+    padding: 30px;
+    border-radius: 14px;
+    border: 1px solid #ebe8f5;
+    box-shadow: 0 5px 20px rgba(40, 30, 80, 0.04);
+}
+
+/* ===== Job Listings ===== */
+.jobs-container,
+.manage-container,
+.application-container {
+    width: 85%;
+    max-width: 1200px;
+    margin: 45px auto;
+}
+
+.search-box {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 13px;
+    margin-bottom: 30px;
+    border: 1px solid #ebe8f5;
+    box-shadow: 0 5px 20px rgba(40, 30, 80, 0.04);
+}
+
+.search-box input {
+    padding: 12px 14px;
+    width: 28%;
+    margin: 5px;
+    border: 1px solid #dedbea;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-box input:focus {
+    border-color: #7357e8;
+    box-shadow: 0 0 0 3px rgba(115, 87, 232, 0.1);
+}
+
+.search-box button {
+    padding: 12px 20px;
+    border: none;
+    background: #7357e8;
+    color: white;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.search-box button:hover {
+    background: #5940c5;
+}
+
+.search-box a {
+    margin-left: 10px;
+    color: #7357e8;
+    text-decoration: none;
+}
+
+/* ===== Job Cards ===== */
+.job-card,
+.manage-job,
+.application-card {
+    background: #ffffff;
+    padding: 25px;
+    margin: 22px 0;
+    border-radius: 13px;
+    border: 1px solid #e9e6f2;
+    box-shadow: 0 4px 15px rgba(40, 30, 80, 0.04);
+    transition: 0.25s ease;
+}
+
+.job-card:hover,
+.manage-job:hover,
+.application-card:hover {
+    border-color: #c8bcff;
+    box-shadow: 0 8px 24px rgba(70, 50, 140, 0.09);
+    transform: translateY(-3px);
+}
+
+.job-card h3,
+.manage-job h3,
+.application-card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 21px;
+    color: #30265b;
+}
+
+.job-card p,
+.manage-job p,
+.application-card p {
+    font-size: 15px;
+}
+
+/* ===== Login and Register Forms ===== */
+.form-container {
+    width: 420px;
+    max-width: calc(100% - 32px);
+    margin: 55px auto;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 15px;
+    border: 1px solid #ebe8f5;
+    box-shadow: 0 10px 35px rgba(40, 30, 80, 0.08);
+}
+
+.form-container h2 {
+    text-align: center;
+    font-size: 27px;
+    margin-top: 0;
+    margin-bottom: 25px;
+    color: #30265b;
+}
+
+.form-container label {
+    display: inline-block;
+    font-weight: 600;
+    font-size: 14px;
+    margin-top: 5px;
+    color: #45415f;
+}
+
+.form-container input,
+.form-container select {
+    width: 100%;
+    padding: 12px 13px;
+    margin-top: 7px;
+    margin-bottom: 17px;
+    border: 1px solid #dedbea;
+    border-radius: 7px;
+    font-size: 14px;
+    background: #ffffff;
+    outline: none;
+}
+
+.form-container input:focus,
+.form-container select:focus {
+    border-color: #7357e8;
+    box-shadow: 0 0 0 3px rgba(115, 87, 232, 0.1);
+}
+
+.form-container button {
+    width: 100%;
+    padding: 13px;
+    background: #7357e8;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+.form-container button:hover {
+    background: #5940c5;
+}
+
+.form-container a {
+    color: #7357e8;
+    text-decoration: none;
+}
+
+.form-container a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Employer Job Management ===== */
+.edit-button,
+.delete-button {
+    display: inline-block;
+    padding: 9px 15px;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    margin: 5px 5px 5px 0;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.edit-button {
+    background: #159d72;
+}
+
+.edit-button:hover {
+    background: #107d5b;
+}
+
+.delete-button {
+    background: #e34f62;
+}
+
+.delete-button:hover {
+    background: #c93449;
+}
+
+/* ===== Pagination ===== */
+.pagination {
+    text-align: center;
+    margin: 35px 0;
+}
+
+.pagination a,
+.pagination strong {
+    display: inline-block;
+    padding: 9px 14px;
+    margin: 4px;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.pagination a {
+    background: #ffffff;
+    border: 1px solid #dedbea;
+    color: #5940c5;
+}
+
+.pagination a:hover {
+    background: #f0edff;
+    border-color: #7357e8;
+}
+
+.pagination strong {
+    background: #7357e8;
+    color: #ffffff;
+    border: 1px solid #7357e8;
+}
+
+/* ===== Tables ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    margin: 20px 0;
+}
+
+th {
+    background: #f0edff;
+    color: #30265b;
+    font-weight: 600;
+}
+
+th, td {
+    padding: 13px 15px;
+    border-bottom: 1px solid #ebe8f5;
+    text-align: left;
+}
+
+tr:hover td {
+    background: #faf9ff;
+}
+
+/* ===== General Form Controls ===== */
+input,
+select,
+textarea {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+input[type="submit"],
+button[type="submit"] {
+    cursor: pointer;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+    .container,
+    .jobs-container,
+    .manage-container,
+    .application-container {
+        width: 92%;
+    }
+
+    .container {
+        padding: 45px 0;
+    }
+
+    .container h1 {
+        font-size: 32px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .section {
+        width: 92%;
+        padding: 22px;
+    }
+
+    .nav,
+    .navbar {
+        padding: 15px 4%;
+    }
+
+    .nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-container a {
+        display: inline-block;
+        margin: 8px 12px 0 0;
+    }
+
+    .search-box input {
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    .search-box button {
+        width: 100%;
+        margin-top: 8px;
+    }
+
+    .form-container {
+        padding: 25px;
+        margin: 35px auto;
+    }
+
+    .job-card,
+    .manage-job,
+    .application-card {
+        padding: 19px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 400px) {
+    .container h1 {
+        font-size: 27px;
+    }
+
+    .form-container {
+        padding: 20px;
+    }
+
+    .button,
+    .details-button,
+    .resume-button {
+        padding: 10px 14px;
+    }
+}
